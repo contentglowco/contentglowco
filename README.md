@@ -13,8 +13,8 @@ I design things and then make them clickable. Based in Moldova, building **Conte
 
 | Project | What it is | Try it |
 |---|---|---|
-| 🐰 **Trash Hop** | A tiny low-poly runner: a bunny, bins and carrots | [Play](https://USERNAME.github.io/trash-hop/) |
-| 🫧 **Glass Palette** | Color palettes previewed on a glass card | [Open](https://USERNAME.github.io/glass-palette/) |
+| 🐰 **Trash Hop** | A tiny low-poly runner: a bunny, bins and carrots | [Play](https://contentglowco.github.io/trash-hop/) |
+| 🫧 **Glass Palette** | Color palettes previewed on a glass card | [Open](https://contentglowco.github.io/glass-palette/) |
 
 ### Find me
 
