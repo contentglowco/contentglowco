@@ -1,16 +1,21 @@
-## Hi there 👋
+<img src="banner.svg" width="100%" alt="ContentGlow: design, web and vibe coding from Moldova">
 
-<!--
-**contentglowco/contentglowco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi there 👋
 
-Here are some ideas to get you started:
+I design things and then make them clickable. Based in Moldova, building **ContentGlow**, my own digital and creative studio.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎨 Graphic design, brand identity, social media, menus and catalogs
+- 🌐 Websites with a glassy, clean look
+- 🤖 Vibe coding: small products, bots and games
+- 🗣️ Русский · Română · English (B1)
+
+### Play with my stuff
+
+| Project | What it is | Try it |
+|---|---|---|
+| 🐰 **Trash Hop** | A tiny low-poly runner: a bunny, bins and carrots | [Play](https://USERNAME.github.io/trash-hop/) |
+| 🫧 **Glass Palette** | Color palettes previewed on a glass card | [Open](https://USERNAME.github.io/glass-palette/) |
+
+### Find me
+
+[Website](https://contentglowco.netlify.app) · [Instagram](https://instagram.com/contentglow.co)
